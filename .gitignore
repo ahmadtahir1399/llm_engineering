@@ -122,7 +122,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -169,3 +168,5 @@ products_vectorstore/
 
 # And ignore any pickle files made during the course
 *.pkl
+config.bat
+node_modules
